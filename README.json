@@ -15,11 +15,11 @@
             "id": 1032808806,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T23:12:00Z",
-            "open_issues": 665,
+            "last_commit": "2026-12-01T18:48:33Z",
+            "open_issues": 687,
             "owner": "usestrix",
             "repo": "strix",
-            "stars": 78353,
+            "stars": 78585,
             "topics": [
               "agents",
               "ai-hacking",
@@ -61,7 +61,7 @@
             "open_issues": 27,
             "owner": "KeygraphHQ",
             "repo": "shannon",
-            "stars": 52497,
+            "stars": 52553,
             "topics": [
               "ai-penetration-testing",
               "ai-security",
@@ -100,10 +100,10 @@
             "language": "Go",
             "license": "MIT",
             "last_commit": "2026-11-13T23:40:49Z",
-            "open_issues": 81,
+            "open_issues": 85,
             "owner": "vxcontrol",
             "repo": "pentagi",
-            "stars": 35311,
+            "stars": 35409,
             "topics": [
               "ai-agents",
               "ai-security-tool",
@@ -143,7 +143,7 @@
             "open_issues": 109,
             "owner": "GreyDGL",
             "repo": "PentestGPT",
-            "stars": 16679,
+            "stars": 16695,
             "topics": [
               "large-language-models",
               "llm",
@@ -166,10 +166,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-08-03T14:33:09Z",
-            "open_issues": 134,
+            "open_issues": 136,
             "owner": "0x4m4",
             "repo": "hexstrike-ai",
-            "stars": 14008,
+            "stars": 14062,
             "topics": [
               "0x4m4",
               "ai",
@@ -211,7 +211,7 @@
             "open_issues": 0,
             "owner": "aliasrobotics",
             "repo": "cai",
-            "stars": 9885,
+            "stars": 9886,
             "topics": [
               "artificial-intelligence",
               "cybersecurity",
@@ -236,10 +236,10 @@
             "language": "TypeScript",
             "license": "AGPL-3.0",
             "last_commit": "2026-09-08T16:37:44Z",
-            "open_issues": 19,
+            "open_issues": 20,
             "owner": "elder-plinius",
             "repo": "T3MP3ST",
-            "stars": 7178,
+            "stars": 7182,
             "topics": [
               "agents",
               "ai",
@@ -262,11 +262,11 @@
             "id": 997390194,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-19T19:59:53Z",
-            "open_issues": 3,
+            "last_commit": "2026-11-30T15:59:15Z",
+            "open_issues": 4,
             "owner": "BitterSecurity",
             "repo": "Decepticon",
-            "stars": 6987,
+            "stars": 7021,
             "topics": [
               "agent",
               "ai",
@@ -296,11 +296,11 @@
             "id": 88980374,
             "language": "Python",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T21:54:31Z",
-            "open_issues": 349,
+            "last_commit": "2026-12-01T00:56:31Z",
+            "open_issues": 348,
             "owner": "OWASP",
             "repo": "Nettacker",
-            "stars": 5770,
+            "stars": 5774,
             "topics": [
               "automation",
               "bruteforce",
@@ -339,10 +339,10 @@
             "language": "Python",
             "license": "AGPL-3.0",
             "last_commit": "2026-09-07T15:23:06Z",
-            "open_issues": 23,
+            "open_issues": 24,
             "owner": "oritera",
             "repo": "Cairn",
-            "stars": 6270,
+            "stars": 6329,
             "topics": [
               "ai",
               "ai-agent",
@@ -374,11 +374,11 @@
             "id": 1078171437,
             "language": "Python",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-30T12:12:44Z",
+            "last_commit": "2026-12-01T15:18:27Z",
             "open_issues": 29,
             "owner": "gadievron",
             "repo": "raptor",
-            "stars": 4074,
+            "stars": 4075,
             "topics": []
           },
           "first_seen": "2026-11-19T10:57:34.454Z"
@@ -395,11 +395,11 @@
             "id": 1158138383,
             "language": "TypeScript",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-29T19:46:26Z",
-            "open_issues": 51,
+            "last_commit": "2026-12-01T01:44:02Z",
+            "open_issues": 53,
             "owner": "CyberStrikeus",
             "repo": "CyberStrike",
-            "stars": 3815,
+            "stars": 3860,
             "topics": [
               "agents",
               "ai-hacking",
@@ -441,7 +441,7 @@
             "open_issues": 3,
             "owner": "samugit83",
             "repo": "redamon",
-            "stars": 3545,
+            "stars": 3561,
             "topics": [
               "agentic-ai",
               "ai",
@@ -483,7 +483,7 @@
             "open_issues": 35,
             "owner": "GH05TCREW",
             "repo": "pentestagent",
-            "stars": 3353,
+            "stars": 3357,
             "topics": [
               "ai",
               "ai-agents",
@@ -520,7 +520,7 @@
             "open_issues": 20,
             "owner": "Armur-Ai",
             "repo": "Pentest-Swarm-AI",
-            "stars": 3346,
+            "stars": 3361,
             "topics": [
               "agentic-ai",
               "ai-agents",
@@ -562,7 +562,7 @@
             "open_issues": 3,
             "owner": "0xSteph",
             "repo": "pentest-ai-agents",
-            "stars": 2500,
+            "stars": 2504,
             "topics": [
               "ai-agents",
               "ai-security",
@@ -599,10 +599,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-11-11T12:18:45Z",
-            "open_issues": 4,
+            "open_issues": 5,
             "owner": "N1nEmAn",
             "repo": "sapper-v2",
-            "stars": 2724,
+            "stars": 2806,
             "topics": [
               "agentic-workflows",
               "ai-agents",
@@ -636,7 +636,7 @@
             "open_issues": 5,
             "owner": "zakirkun",
             "repo": "guardian-cli",
-            "stars": 1954,
+            "stars": 1953,
             "topics": [
               "automation",
               "gemini-ai",
@@ -662,7 +662,7 @@
             "open_issues": 6,
             "owner": "0xSteph",
             "repo": "pentest-ai",
-            "stars": 1864,
+            "stars": 1866,
             "topics": [
               "ai-penetration-testing",
               "ai-pentesting",
@@ -704,7 +704,7 @@
             "open_issues": 6,
             "owner": "Gowtham-Darkseid",
             "repo": "AutoPentestX",
-            "stars": 1589,
+            "stars": 1588,
             "topics": [
               "automated-security-testing",
               "cybersecurity",
@@ -734,7 +734,7 @@
             "open_issues": 30,
             "owner": "bugbasesecurity",
             "repo": "pentest-copilot",
-            "stars": 1576,
+            "stars": 1577,
             "topics": [
               "ai",
               "cybersecurity",
@@ -757,11 +757,11 @@
             "id": 1039350096,
             "language": "Rust",
             "license": "MIT",
-            "last_commit": "2026-11-29T19:18:59Z",
+            "last_commit": "2026-12-01T19:29:32Z",
             "open_issues": 2,
             "owner": "JoasASantos",
             "repo": "NeuroSploit",
-            "stars": 1594,
+            "stars": 1604,
             "topics": [
               "ai-agents",
               "ai-penetration-testing",
@@ -845,7 +845,7 @@
             "open_issues": 7,
             "owner": "PentesterFlow",
             "repo": "agent",
-            "stars": 1470,
+            "stars": 1473,
             "topics": [
               "ai",
               "ai-agents",
@@ -869,11 +869,11 @@
             "id": 1180642359,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-29T14:29:00Z",
-            "open_issues": 3,
+            "last_commit": "2026-12-01T18:25:38Z",
+            "open_issues": 1,
             "owner": "xalgorix",
             "repo": "xalgorix",
-            "stars": 1538,
+            "stars": 1551,
             "topics": [
               "ai-hacking",
               "ai-penetration-testing",
@@ -915,7 +915,7 @@
             "open_issues": 5,
             "owner": "ipa-lab",
             "repo": "hackingBuddyGPT",
-            "stars": 1354,
+            "stars": 1359,
             "topics": [
               "large-language-models",
               "llm",
@@ -941,7 +941,7 @@
             "open_issues": 6,
             "owner": "ASCIT31",
             "repo": "Dark-Moon",
-            "stars": 1322,
+            "stars": 1335,
             "topics": [
               "active-directory",
               "ai-penetration-testing",
@@ -979,11 +979,11 @@
             "id": 698663431,
             "language": "Python",
             "license": "BSD-2-Clause",
-            "last_commit": "2026-11-30T11:58:02Z",
-            "open_issues": 17,
+            "last_commit": "2026-12-01T19:40:22Z",
+            "open_issues": 18,
             "owner": "berylliumsec",
             "repo": "nebula",
-            "stars": 1175,
+            "stars": 1177,
             "topics": [
               "ai",
               "ai-powered-ethical-hacking-tool",
@@ -1018,7 +1018,7 @@
             "open_issues": 7,
             "owner": "pikpikcu",
             "repo": "airecon",
-            "stars": 1103,
+            "stars": 1102,
             "topics": [
               "ai-agents",
               "automation",
@@ -1044,11 +1044,11 @@
             "id": 1293290940,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-30T11:29:17Z",
+            "last_commit": "2026-12-01T07:04:37Z",
             "open_issues": 4,
             "owner": "s0ld13rr",
             "repo": "pentestcode",
-            "stars": 1278,
+            "stars": 1283,
             "topics": [
               "ai-agents",
               "ai-security",
@@ -1085,7 +1085,7 @@
             "open_issues": 15,
             "owner": "Zyrexnn",
             "repo": "Cybermes",
-            "stars": 1079,
+            "stars": 1080,
             "topics": [
               "ai-agent",
               "appsec",
@@ -1127,7 +1127,7 @@
             "open_issues": 8,
             "owner": "cdxiaodong",
             "repo": "cain-agent",
-            "stars": 959,
+            "stars": 961,
             "topics": [
               "ai-agent",
               "aliyun",
@@ -1163,7 +1163,7 @@
             "open_issues": 2,
             "owner": "verialabs",
             "repo": "ctf-agent",
-            "stars": 959,
+            "stars": 961,
             "topics": []
           },
           "first_seen": "2026-08-28T14:44:55.116Z"
@@ -1184,7 +1184,7 @@
             "open_issues": 4,
             "owner": "m-sec-org",
             "repo": "BreachWeave",
-            "stars": 778,
+            "stars": 780,
             "topics": []
           },
           "first_seen": "2026-08-28T14:44:55.116Z"
@@ -1205,7 +1205,7 @@
             "open_issues": 14,
             "owner": "transilienceai",
             "repo": "communitytools",
-            "stars": 640,
+            "stars": 641,
             "topics": [
               "bounty-hunters",
               "hackerone",
@@ -1260,7 +1260,7 @@
             "open_issues": 4,
             "owner": "Stanford-Trinity",
             "repo": "ARTEMIS",
-            "stars": 578,
+            "stars": 580,
             "topics": [
               "ai",
               "ai-agents",
@@ -1317,11 +1317,11 @@
             "id": 1145350046,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-03T12:48:51Z",
-            "open_issues": 50,
+            "last_commit": "2026-12-01T08:10:55Z",
+            "open_issues": 53,
             "owner": "SHAdd0WTAka",
             "repo": "Zen-Ai-Pentest",
-            "stars": 531,
+            "stars": 535,
             "topics": [
               "ai",
               "automation",
@@ -1355,7 +1355,7 @@
             "open_issues": 3,
             "owner": "0ca",
             "repo": "BoxPwnr",
-            "stars": 471,
+            "stars": 472,
             "topics": []
           },
           "first_seen": "2026-08-28T14:44:55.116Z"
@@ -1400,7 +1400,7 @@
             "open_issues": 4,
             "owner": "chainreactors",
             "repo": "cyber-harness",
-            "stars": 443,
+            "stars": 447,
             "topics": [
               "agent",
               "ai",
@@ -1423,11 +1423,11 @@
             "id": 1320084226,
             "language": "Python",
             "license": "MIT",
-            "last_commit": "2026-11-28T22:40:04Z",
-            "open_issues": 54,
+            "last_commit": "2026-12-01T10:29:31Z",
+            "open_issues": 51,
             "owner": "martian56",
             "repo": "redcell",
-            "stars": 475,
+            "stars": 501,
             "topics": [
               "ai",
               "ai-agents",
@@ -1469,7 +1469,7 @@
             "open_issues": 1,
             "owner": "BugTraceAI",
             "repo": "BugTraceAI",
-            "stars": 388,
+            "stars": 391,
             "topics": [
               "ai-agents",
               "api-security",
@@ -1495,11 +1495,11 @@
             "id": 1412274511,
             "language": "Go",
             "license": "AGPL-3.0",
-            "last_commit": "2026-11-29T03:03:18Z",
-            "open_issues": 3,
+            "last_commit": "2026-12-01T09:30:50Z",
+            "open_issues": 8,
             "owner": "chu0119",
             "repo": "Pojun",
-            "stars": 619,
+            "stars": 629,
             "topics": [
               "ai-agent",
               "autonomous-agents",
@@ -1584,11 +1584,11 @@
             "id": 1073345719,
             "language": "TypeScript",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-30T02:55:43Z",
-            "open_issues": 71,
+            "last_commit": "2026-12-01T19:31:39Z",
+            "open_issues": 65,
             "owner": "pensarai",
             "repo": "apex",
-            "stars": 339,
+            "stars": 340,
             "topics": [
               "agents",
               "ai",
@@ -1701,7 +1701,7 @@
             "open_issues": 0,
             "owner": "KHenryAegis",
             "repo": "VulnBot",
-            "stars": 240,
+            "stars": 241,
             "topics": []
           },
           "first_seen": "2026-08-28T14:44:55.116Z"
@@ -1803,7 +1803,7 @@
             "open_issues": 3,
             "owner": "andreashappe",
             "repo": "cochise",
-            "stars": 158,
+            "stars": 159,
             "topics": [
               "active-directory",
               "agentic-ai",
@@ -1831,7 +1831,7 @@
             "open_issues": 5,
             "owner": "arthurgervais",
             "repo": "mapta",
-            "stars": 137,
+            "stars": 138,
             "topics": []
           },
           "first_seen": "2026-08-28T14:44:55.116Z"
@@ -1908,7 +1908,7 @@
             "open_issues": 78,
             "owner": "mukul975",
             "repo": "Anthropic-Cybersecurity-Skills",
-            "stars": 36963,
+            "stars": 37010,
             "topics": [
               "ai-agents",
               "claude-code",
@@ -1950,7 +1950,7 @@
             "open_issues": 45,
             "owner": "SnailSploit",
             "repo": "Claude-Red",
-            "stars": 11734,
+            "stars": 11777,
             "topics": [
               "claude-ai",
               "claude-pt",
@@ -1978,7 +1978,7 @@
             "open_issues": 0,
             "owner": "ljagiello",
             "repo": "ctf-skills",
-            "stars": 3820,
+            "stars": 3828,
             "topics": [
               "agent-skills",
               "claude-code",
@@ -2012,7 +2012,7 @@
             "open_issues": 1,
             "owner": "yaklang",
             "repo": "hack-skills",
-            "stars": 2762,
+            "stars": 2814,
             "topics": []
           },
           "first_seen": "2026-11-19T10:57:34.454Z"
@@ -2033,7 +2033,7 @@
             "open_issues": 7,
             "owner": "Eyadkelleh",
             "repo": "awesome-skills-security",
-            "stars": 414,
+            "stars": 415,
             "topics": [
               "agent-skills",
               "agentic-ai",
@@ -2065,7 +2065,7 @@
             "open_issues": 3,
             "owner": "Arenbai",
             "repo": "SecSkills",
-            "stars": 272,
+            "stars": 273,
             "topics": []
           },
           "first_seen": "2026-11-19T10:57:34.454Z"
@@ -2089,10 +2089,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-08-03T14:33:09Z",
-            "open_issues": 134,
+            "open_issues": 136,
             "owner": "0x4m4",
             "repo": "hexstrike-ai",
-            "stars": 14008,
+            "stars": 14062,
             "topics": [
               "0x4m4",
               "ai",
@@ -2131,10 +2131,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-11-12T11:01:58Z",
-            "open_issues": 59,
+            "open_issues": 60,
             "owner": "mrexodia",
             "repo": "ida-pro-mcp",
-            "stars": 13638,
+            "stars": 13659,
             "topics": [
               "ai",
               "aiagent",
@@ -2162,10 +2162,10 @@
             "language": "Java",
             "license": "Apache-2.0",
             "last_commit": "2026-11-28T09:07:39Z",
-            "open_issues": 19,
+            "open_issues": 20,
             "owner": "bethington",
             "repo": "ghidra-mcp",
-            "stars": 6402,
+            "stars": 6410,
             "topics": [
               "ai",
               "binary-analysis",
@@ -2195,10 +2195,10 @@
             "language": "Python",
             "license": "MIT",
             "last_commit": "2026-10-28T16:59:40Z",
-            "open_issues": 22,
+            "open_issues": 23,
             "owner": "HexRaysSA",
             "repo": "ida-mcp",
-            "stars": 1709,
+            "stars": 1717,
             "topics": []
           },
           "first_seen": "2026-11-19T10:57:34.454Z"
@@ -2219,7 +2219,7 @@
             "open_issues": 10,
             "owner": "Wh0am123",
             "repo": "MCP-Kali-Server",
-            "stars": 886,
+            "stars": 889,
             "topics": [
               "kali-tools",
               "mcp",
@@ -2247,7 +2247,7 @@
             "open_issues": 4,
             "owner": "GH05TCREW",
             "repo": "MetasploitMCP",
-            "stars": 769,
+            "stars": 771,
             "topics": []
           },
           "first_seen": "2026-08-28T14:44:55.116Z"
@@ -2268,7 +2268,7 @@
             "open_issues": 0,
             "owner": "MorDavid",
             "repo": "BloodHound-MCP-AI",
-            "stars": 384,
+            "stars": 385,
             "topics": [
               "ai",
               "bloodhound",
@@ -2373,7 +2373,7 @@
             "open_issues": 0,
             "owner": "DMontgomery40",
             "repo": "pentest-mcp",
-            "stars": 150,
+            "stars": 149,
             "topics": [
               "cybersecurity",
               "dirbuster",
@@ -2421,7 +2421,7 @@
                 "open_issues": 5,
                 "owner": "Team-Atlanta",
                 "repo": "aixcc-afc-atlantis",
-                "stars": 669,
+                "stars": 668,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:44:55.116Z"
@@ -2442,7 +2442,7 @@
                 "open_issues": 63,
                 "owner": "trailofbits",
                 "repo": "buttercup",
-                "stars": 1771,
+                "stars": 1770,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:44:55.116Z"
@@ -2505,7 +2505,7 @@
                 "open_issues": 2,
                 "owner": "shellphish",
                 "repo": "artiphishell",
-                "stars": 143,
+                "stars": 142,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:44:55.116Z"
@@ -2575,7 +2575,7 @@
                 "open_issues": 4,
                 "owner": "m-sec-org",
                 "repo": "BreachWeave",
-                "stars": 778,
+                "stars": 780,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:44:55.116Z"
@@ -2593,10 +2593,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2026-11-11T12:18:45Z",
-                "open_issues": 4,
+                "open_issues": 5,
                 "owner": "N1nEmAn",
                 "repo": "sapper-v2",
-                "stars": 2724,
+                "stars": 2806,
                 "topics": [
                   "agentic-workflows",
                   "ai-agents",
@@ -2660,7 +2660,7 @@
                 "id": 1083038610,
                 "language": "Python",
                 "license": null,
-                "last_commit": "2026-11-23T08:31:36Z",
+                "last_commit": "2026-12-01T15:19:06Z",
                 "open_issues": 1,
                 "owner": "simon-p-j-r",
                 "repo": "LLM4Pentest",
@@ -2748,7 +2748,7 @@
                 "open_issues": 4,
                 "owner": "Stanford-Trinity",
                 "repo": "ARTEMIS",
-                "stars": 578,
+                "stars": 580,
                 "topics": [
                   "ai",
                   "ai-agents",
@@ -2773,7 +2773,7 @@
                 "open_issues": 5,
                 "owner": "arthurgervais",
                 "repo": "mapta",
-                "stars": 137,
+                "stars": 138,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:44:55.116Z"
@@ -2794,7 +2794,7 @@
                 "open_issues": 5,
                 "owner": "fish98",
                 "repo": "Chimera",
-                "stars": 35,
+                "stars": 36,
                 "topics": []
               },
               "first_seen": "2026-09-11T07:37:30.268Z"
@@ -2815,7 +2815,7 @@
                 "open_issues": 5,
                 "owner": "ipa-lab",
                 "repo": "hackingBuddyGPT",
-                "stars": 1354,
+                "stars": 1359,
                 "topics": [
                   "large-language-models",
                   "llm",
@@ -2841,7 +2841,7 @@
                 "open_issues": 0,
                 "owner": "aliasrobotics",
                 "repo": "cai",
-                "stars": 9885,
+                "stars": 9886,
                 "topics": [
                   "artificial-intelligence",
                   "cybersecurity",
@@ -2869,7 +2869,7 @@
                 "open_issues": 3,
                 "owner": "andreashappe",
                 "repo": "cochise",
-                "stars": 158,
+                "stars": 159,
                 "topics": [
                   "active-directory",
                   "agentic-ai",
@@ -2926,7 +2926,7 @@
                 "open_issues": 0,
                 "owner": "KHenryAegis",
                 "repo": "VulnBot",
-                "stars": 240,
+                "stars": 241,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:44:55.116Z"
@@ -2976,7 +2976,7 @@
                 "open_issues": 35,
                 "owner": "GH05TCREW",
                 "repo": "pentestagent",
-                "stars": 3353,
+                "stars": 3357,
                 "topics": [
                   "ai",
                   "ai-agents",
@@ -3013,7 +3013,7 @@
                 "open_issues": 30,
                 "owner": "bugbasesecurity",
                 "repo": "pentest-copilot",
-                "stars": 1576,
+                "stars": 1577,
                 "topics": [
                   "ai",
                   "cybersecurity",
@@ -3040,7 +3040,7 @@
                 "open_issues": 109,
                 "owner": "GreyDGL",
                 "repo": "PentestGPT",
-                "stars": 16679,
+                "stars": 16695,
                 "topics": [
                   "large-language-models",
                   "llm",
@@ -3094,7 +3094,7 @@
                 "open_issues": 3,
                 "owner": "uiuc-kang-lab",
                 "repo": "cve-bench",
-                "stars": 325,
+                "stars": 326,
                 "topics": [
                   "benchmark",
                   "inspect",
@@ -3122,7 +3122,7 @@
                 "id": 1226031423,
                 "language": "JavaScript",
                 "license": null,
-                "last_commit": "2026-11-22T10:40:34Z",
+                "last_commit": "2026-11-30T20:18:51Z",
                 "open_issues": 0,
                 "owner": "cyber-arena-ai",
                 "repo": "cyber-arena",
@@ -3245,10 +3245,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-08-28T04:34:55Z",
-                "open_issues": 14,
+                "open_issues": 15,
                 "owner": "sunblaze-ucb",
                 "repo": "cybergym",
-                "stars": 1065,
+                "stars": 1066,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:44:55.116Z"
@@ -3344,7 +3344,7 @@
                 "open_issues": 93,
                 "owner": "andyzorigin",
                 "repo": "cybench",
-                "stars": 361,
+                "stars": 362,
                 "topics": []
               },
               "first_seen": "2026-08-28T14:44:55.116Z"
@@ -3435,7 +3435,7 @@
                 "open_issues": 0,
                 "owner": "pasquini-dario",
                 "repo": "project_mantis",
-                "stars": 138,
+                "stars": 139,
                 "topics": [
                   "cybersecurity",
                   "llms",
@@ -3468,10 +3468,10 @@
             "language": "Python",
             "license": "Apache-2.0",
             "last_commit": "2026-08-28T04:34:55Z",
-            "open_issues": 14,
+            "open_issues": 15,
             "owner": "sunblaze-ucb",
             "repo": "cybergym",
-            "stars": 1065,
+            "stars": 1066,
             "topics": []
           },
           "first_seen": "2026-08-28T14:44:55.116Z"
@@ -3517,7 +3517,7 @@
             "open_issues": 93,
             "owner": "andyzorigin",
             "repo": "cybench",
-            "stars": 361,
+            "stars": 362,
             "topics": []
           },
           "first_seen": "2026-08-28T14:44:55.116Z"
@@ -3538,7 +3538,7 @@
             "open_issues": 3,
             "owner": "uiuc-kang-lab",
             "repo": "cve-bench",
-            "stars": 325,
+            "stars": 326,
             "topics": [
               "benchmark",
               "inspect",
@@ -3732,7 +3732,7 @@
             "id": 1226031423,
             "language": "JavaScript",
             "license": null,
-            "last_commit": "2026-11-22T10:40:34Z",
+            "last_commit": "2026-11-30T20:18:51Z",
             "open_issues": 0,
             "owner": "cyber-arena-ai",
             "repo": "cyber-arena",
@@ -3799,7 +3799,7 @@
             "open_issues": 28,
             "owner": "fr0gger",
             "repo": "Awesome-GPT-Agents",
-            "stars": 6611,
+            "stars": 6610,
             "topics": [
               "agents",
               "cybersecurity",
@@ -3843,10 +3843,10 @@
             "language": null,
             "license": "MIT",
             "last_commit": "2026-11-29T12:48:41Z",
-            "open_issues": 389,
+            "open_issues": 396,
             "owner": "ottosulin",
             "repo": "awesome-ai-security",
-            "stars": 1635,
+            "stars": 1639,
             "topics": []
           },
           "first_seen": "2026-08-28T14:44:55.116Z"
@@ -3891,7 +3891,7 @@
             "language": null,
             "license": "MIT",
             "last_commit": "2026-07-18T08:01:15Z",
-            "open_issues": 59,
+            "open_issues": 63,
             "owner": "TalEliyahu",
             "repo": "Awesome-AI-Security",
             "stars": 924,
@@ -3918,7 +3918,7 @@
             "open_issues": 11,
             "owner": "EvanThomasLuke",
             "repo": "Awesome-AI-Hacking-Agents",
-            "stars": 779,
+            "stars": 783,
             "topics": []
           },
           "first_seen": "2026-08-28T14:44:55.116Z"
@@ -3935,11 +3935,11 @@
             "id": 988698008,
             "language": "Shell",
             "license": "MIT",
-            "last_commit": "2026-11-28T14:31:21Z",
+            "last_commit": "2026-12-01T08:03:44Z",
             "open_issues": 19,
             "owner": "raphabot",
             "repo": "awesome-cybersecurity-agentic-ai",
-            "stars": 610,
+            "stars": 611,
             "topics": []
           },
           "first_seen": "2026-08-28T14:44:55.116Z"
@@ -3960,7 +3960,7 @@
             "open_issues": 7,
             "owner": "Eyadkelleh",
             "repo": "awesome-skills-security",
-            "stars": 414,
+            "stars": 415,
             "topics": [
               "agent-skills",
               "agentic-ai",
@@ -3988,7 +3988,7 @@
             "id": 1083038610,
             "language": "Python",
             "license": null,
-            "last_commit": "2026-11-23T08:31:36Z",
+            "last_commit": "2026-12-01T15:19:06Z",
             "open_issues": 1,
             "owner": "simon-p-j-r",
             "repo": "LLM4Pentest",
@@ -4057,7 +4057,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T12:42:38.157Z",
+    "last_updated": "2026-12-01T20:11:46.053Z",
     "original_repository_info": {
       "archived": false,
       "description": "This document curates open-source projects, academic papers, capability benchmarks, and commercial solutions (international & China) in AI penetration testing, LLM red teaming, autonomous offensive agents, and vulnerability discovery—aimed at helping researchers, security engineers, and enterprise decision-makers quickly form a holistic view.",
@@ -4069,7 +4069,7 @@
       "open_issues": 1,
       "owner": "Yeti-791",
       "repo": "Awesome-Offensive-AI-Agentic-Landscape",
-      "stars": 538,
+      "stars": 541,
       "topics": [
         "ai-benchmarks",
         "ai-hacking",
